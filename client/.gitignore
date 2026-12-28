@@ -1,0 +1,17 @@
+# Frontend dependencies & build
+node_modules/
+dist/
+dist-ssr/
+
+# Environment variables (NEVER commit .env files!)
+.env
+.env.*
+*.env
+!.env.example
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+

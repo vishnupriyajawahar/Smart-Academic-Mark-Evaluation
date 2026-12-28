@@ -1,0 +1,19 @@
+{
+  "name": "college-internal-marks-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "College Internal Marks Management System (React + Vite + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "env:setup": "npm --prefix server run env:setup",
+    "env:check": "npm --prefix server run env:check",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "seed:reset": "npm --prefix server run seed:reset",
+    "test:server": "npm --prefix server test"
+  }
+}
+

@@ -1,0 +1,20 @@
+# Backend dependencies
+node_modules/
+
+# Environment variables & secrets (NEVER commit .env files!)
+.env
+.env.*
+*.env
+!.env.example
+
+# Logs & temp files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local database backups & exports
+backups/*.json
+*.backup.json
+uploads/
+
